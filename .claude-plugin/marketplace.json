@@ -1,0 +1,11 @@
+{
+  "name": "touchgrass",
+  "owner": { "name": "Rajarshi Mondal", "url": "https://github.com/Rajarshi44" },
+  "plugins": [
+    {
+      "name": "touchgrass",
+      "source": "./",
+      "description": "Local job search with an MCP server: scan, rank, score, tailor, track — and stay sane."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "touchgrass": { "type": "stdio", "command": "touchgrass", "args": ["mcp"] }
+  }
+}
