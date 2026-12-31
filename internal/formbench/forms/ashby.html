@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><title>Product Engineer @ Contoso</title>
+<style>._field{margin:12px 0}._yesno button{padding:6px 18px;border:1px solid #999;background:#fff}._yesno button._active{background:#222;color:#fff}</style>
+<h1>Product Engineer</h1><p>Remote, United States</p>
+<form method="post" action="/submit/ashby" enctype="multipart/form-data" id="f">
+<div class="_field"><label class="_label" for="_systemfield_name">Name</label><input id="_systemfield_name" name="_systemfield_name" type="text" required></div>
+<div class="_field"><label class="_label" for="_systemfield_email">Email</label><input id="_systemfield_email" name="_systemfield_email" type="email" required></div>
+<div class="_field"><label class="_label" for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+<div class="_field"><label class="_label" for="_systemfield_resume">Resume</label>
+  <div class="_upload"><button type="button" onclick="document.getElementById('_systemfield_resume').click()">Upload File</button><span>or drag and drop here</span>
+  <input id="_systemfield_resume" name="_systemfield_resume" type="file" required style="display:none"></div></div>
+<div class="_field"><label class="_label" for="loc">Location</label><input id="loc" name="location" type="text" placeholder="Start typing..."></div>
+<div class="_field"><label class="_label" for="li">LinkedIn URL</label><input id="li" name="linkedin" type="text"></div>
+<div class="_field"><label class="_label" for="gh">GitHub URL</label><input id="gh" name="github" type="text"></div>
+<div class="_field"><label class="_label" for="pn">What are your pronouns?</label><input id="pn" name="pronouns" type="text"></div>
+<div class="_field"><label class="_label" id="sp-label">Do you require visa sponsorship to work in the United States?</label>
+  <div class="_yesno" role="radiogroup" aria-labelledby="sp-label" aria-required="true" data-name="sponsorship">
+    <button type="button" role="radio" aria-checked="false">Yes</button><button type="button" role="radio" aria-checked="false">No</button></div>
+  <input type="hidden" name="sponsorship"></div>
+<fieldset class="_field"><legend class="_label">How did you hear about us?</legend>
+  <label><input type="radio" name="source" value="LinkedIn"> LinkedIn</label>
+  <label><input type="radio" name="source" value="Company website"> Company website</label>
+  <label><input type="radio" name="source" value="A friend"> A friend</label>
+  <label><input type="radio" name="source" value="Other"> Other</label></fieldset>
+<div class="_field"><label class="_label" for="proud">Tell us about a project you are proud of</label><textarea id="proud" name="proud" required></textarea></div>
+<button type="submit" class="_submit">Submit Application</button>
+</form>
+<script>
+// Yes/No rendered as two buttons; the answer lives in a hidden input.
+document.querySelectorAll("._yesno").forEach(g => {
+  const hidden = g.parentElement.querySelector('input[type=hidden]');
+  g.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    g.querySelectorAll("button").forEach(x => { x.classList.remove("_active"); x.setAttribute("aria-checked", "false"); });
+    b.classList.add("_active"); b.setAttribute("aria-checked", "true"); hidden.value = b.textContent;
+  }));
+});
+document.getElementById("f").addEventListener("submit", e => {
+  if (!document.querySelector('input[name=sponsorship]').value) { e.preventDefault(); document.body.insertAdjacentHTML("beforeend", '<div role="alert">Please answer the sponsorship question</div>'); }
+});
+</script>

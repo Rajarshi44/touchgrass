@@ -1,0 +1,52 @@
+<!doctype html><meta charset="utf-8"><title>Software Development Engineer I - Tailspin Careers</title>
+<style>[data-step]{display:none}[data-step].on{display:block}.f{margin:10px 0}</style>
+<h2 data-automation-id="jobPostingHeader">Software Development Engineer I</h2><p>Hyderabad, India</p>
+<form method="post" action="/submit/workday" enctype="multipart/form-data" id="wd">
+<div data-step="1" class="on"><h3>My Information</h3>
+<div class="f" data-automation-id="formField-source"><label for="src">How Did You Hear About Us?<abbr title="required">*</abbr></label>
+  <select id="src" name="source" aria-required="true"><option value="">select one</option><option>Job Board</option><option>Company Website</option><option>Employee Referral</option><option>University</option></select></div>
+<div class="f" data-automation-id="formField-country"><label for="ctry">Country<abbr title="required">*</abbr></label>
+  <select id="ctry" name="country" aria-required="true"><option value="">select one</option><option>Germany</option><option>India</option><option>United States of America</option></select></div>
+<div class="f" data-automation-id="formField-legalName--firstName"><label for="fn">First Name<abbr title="required">*</abbr></label><input id="fn" name="firstName" type="text" aria-required="true"></div>
+<div class="f" data-automation-id="formField-legalName--lastName"><label for="ln">Last Name<abbr title="required">*</abbr></label><input id="ln" name="lastName" type="text" aria-required="true"></div>
+<div class="f" data-automation-id="formField-city"><label for="city">City<abbr title="required">*</abbr></label><input id="city" name="city" type="text" aria-required="true"></div>
+<div class="f" data-automation-id="formField-email"><label for="em">Email Address<abbr title="required">*</abbr></label><input id="em" name="email" type="text" aria-required="true"></div>
+<div class="f" data-automation-id="formField-phoneType"><label for="pt">Phone Device Type<abbr title="required">*</abbr></label>
+  <select id="pt" name="phoneType" aria-required="true"><option value="">select one</option><option>Landline</option><option>Mobile</option></select></div>
+<div class="f" data-automation-id="formField-phoneNumber"><label for="pn">Phone Number<abbr title="required">*</abbr></label><input id="pn" name="phoneNumber" type="text" aria-required="true"></div>
+<button type="button" data-automation-id="pageFooterNextButton" onclick="go(2)">Save and Continue</button></div>
+
+<div data-step="2"><h3>My Experience</h3>
+<div class="f" data-automation-id="formField-school"><label for="sch">School or University<abbr title="required">*</abbr></label><input id="sch" name="school" type="text" aria-required="true"></div>
+<div class="f" data-automation-id="formField-degree"><label for="deg">Degree<abbr title="required">*</abbr></label>
+  <select id="deg" name="degree" aria-required="true"><option value="">select one</option><option>Associate's Degree</option><option>Bachelor's Degree</option><option>Master's Degree</option><option>Doctorate</option></select></div>
+<div class="f" data-automation-id="formField-resume"><div id="rl">Resume/CV<abbr title="required">*</abbr></div>
+  <div data-automation-id="file-upload-drop-zone"><button type="button" data-automation-id="select-files" onclick="document.getElementById('up').click()">Select files</button>
+  <input id="up" name="resume" type="file" aria-labelledby="rl" aria-required="true" style="display:none"></div></div>
+<div class="f" data-automation-id="formField-linkedin"><label for="lnk">LinkedIn</label><input id="lnk" name="linkedin" type="text"></div>
+<button type="button" data-automation-id="pageFooterNextButton" onclick="go(3)">Save and Continue</button></div>
+
+<div data-step="3"><h3>Application Questions</h3>
+<div class="f"><label for="q1">Are you legally authorized to work in the country in which this job is located?<abbr title="required">*</abbr></label>
+  <select id="q1" name="authorized" aria-required="true"><option value="">select one</option><option>Yes</option><option>No</option></select></div>
+<div class="f"><label for="q2">Will you now or in the future require sponsorship for an employment visa?<abbr title="required">*</abbr></label>
+  <select id="q2" name="sponsorship" aria-required="true"><option value="">select one</option><option>Yes</option><option>No</option></select></div>
+<div class="f"><label for="q3">Are you willing to relocate for this role?<abbr title="required">*</abbr></label>
+  <select id="q3" name="relocate" aria-required="true"><option value="">select one</option><option>Yes</option><option>No</option></select></div>
+<button type="button" data-automation-id="pageFooterNextButton" onclick="go(4)">Save and Continue</button></div>
+
+<div data-step="4"><h3>Voluntary Disclosures</h3>
+<div class="f"><label for="g">Gender</label><select id="g" name="gender"><option value="">select one</option><option>Female</option><option>Male</option><option>I do not wish to answer</option></select></div>
+<div class="f"><label><input type="checkbox" name="terms" aria-required="true"> I have read and agree to the terms and conditions<abbr title="required">*</abbr></label></div>
+<button type="submit" data-automation-id="pageFooterNextButton">Submit</button></div>
+</form>
+<script>
+// Each step validates before the next one appears, like the real thing.
+function go(n) {
+  const cur = document.querySelector("[data-step].on");
+  document.querySelectorAll("[role=alert]").forEach(a => a.remove());
+  const missing = [...cur.querySelectorAll("[aria-required=true]")].filter(el => el.type === "file" ? !el.files.length : !el.value);
+  if (missing.length) { cur.insertAdjacentHTML("beforeend", '<div role="alert">Errors found: ' + missing.length + ' required field(s) are empty</div>'); return; }
+  cur.classList.remove("on"); document.querySelector('[data-step="' + n + '"]').classList.add("on");
+}
+</script>

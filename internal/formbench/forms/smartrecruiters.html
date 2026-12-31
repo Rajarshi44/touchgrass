@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Graduate Software Engineer | Wingtip</title>
+<h1>Graduate Software Engineer</h1><p>Pune, India</p>
+<form method="post" action="/submit/smartrecruiters" enctype="multipart/form-data">
+<section><h2>Personal information</h2>
+<label for="first-name-input">First name <span aria-hidden="true">*</span></label><input id="first-name-input" name="firstName" required>
+<label for="last-name-input">Last name <span aria-hidden="true">*</span></label><input id="last-name-input" name="lastName" required>
+<label for="email-input">Email <span aria-hidden="true">*</span></label><input id="email-input" name="email" type="email" required>
+<label for="confirm-email-input">Confirm your email <span aria-hidden="true">*</span></label><input id="confirm-email-input" name="confirmEmail" type="email" required>
+<label for="city-input">City <span aria-hidden="true">*</span></label><input id="city-input" name="city" required>
+<label for="phone-input">Phone number</label><input id="phone-input" name="phone" type="tel">
+</section>
+<section><h2>Experience</h2>
+<label for="linkedin-input">LinkedIn</label><input id="linkedin-input" name="linkedin">
+<div class="dropzone"><span id="resume-heading">Resume <span aria-hidden="true">*</span></span><p>Drop your file here or</p>
+  <label class="btn" for="resume-input">choose a file</label><input id="resume-input" name="resume" type="file" aria-labelledby="resume-heading" required style="opacity:0;width:1px;height:1px;position:absolute"></div>
+<label for="message-input">Message to the Hiring Team</label><textarea id="message-input" name="message" placeholder="Let the company know about your interest working there"></textarea>
+</section>
+<section><h2>Preliminary questions</h2>
+<label for="q-notice">What is your notice period? <span aria-hidden="true">*</span></label><input id="q-notice" name="noticePeriod" required>
+<label for="q-grad">Expected graduation date <span aria-hidden="true">*</span></label><input id="q-grad" name="graduation" required>
+<label for="q-uni">University <span aria-hidden="true">*</span></label><input id="q-uni" name="university" required>
+</section>
+<label><input type="checkbox" name="privacy" required> I have read the Privacy Notice and consent to the processing of my personal data <span aria-hidden="true">*</span></label>
+<button type="submit">Submit</button>
+</form>

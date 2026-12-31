@@ -1,0 +1,24 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>バックエンドエンジニア | 株式会社みどり丘</title>
+<style>th{text-align:left;width:220px}.badge{background:#c33;color:#fff;font-size:11px;margin-left:6px}.any{background:#888}</style>
+<h1>バックエンドエンジニア</h1><p>勤務地: 東京</p>
+<div class="cookie-box"><p>当サイトは Cookie を使用します</p><label><input type="checkbox" name="cookie_stats" checked> 統計</label><button type="button">すべて許可</button></div>
+<div id="job"><p>わたしたちと一緒に働きませんか。</p><button type="button" onclick="document.getElementById('f').hidden=false;document.getElementById('job').hidden=true">応募する</button></div>
+<form id="f" hidden method="post" action="/submit/japan" enctype="multipart/form-data">
+<div class="row"><div><span class="label badge">必須</span><span>名前</span></div><div><div><div><input type="text" name="lastName" placeholder="例）山田" required></div><div><input type="text" name="firstName" placeholder="例）花子" required></div></div></div></div>
+<div class="row"><div><span class="label badge any">任意</span><span>フリガナ</span></div><div><div><div><input type="text" name="lastNameKana" placeholder="例）ヤマダ"></div><div><input type="text" name="firstNameKana" placeholder="例）ハナコ"></div></div></div></div>
+<div class="row"><div><span class="label badge">必須</span><span>名前（ローマ字）</span></div><div><div><div><input type="text" name="firstNameEn" placeholder="例）Hanako" required></div><div><input type="text" name="lastNameEn" placeholder="例）Yamada" required></div></div></div></div>
+<div class="row"><div><span class="label badge">必須</span><span>書類</span><p>※ファイル名は「職務経歴書_氏名」としてください。</p></div><div><p>ここにファイルをドロップしてください</p><p>（最大100MBまで）</p><span>PDFデータでのご登録をお願い致します。</span><span>The maximum file size is 30MB.</span><label>ファイルを選択<input type="file" name="cv" required></label></div></div>
+<table>
+<tr><th>生年月日<span class="badge">必須</span></th><td>
+  <select name="birth_year" required><option value="">年</option><option>1999</option><option>2003</option><option>2004</option></select><span> / </span>
+  <select name="birth_month" required><option value="">月</option><option>1</option><option>2</option><option>3</option></select><span> / </span>
+  <select name="birth_day" required><option value="">日</option><option>1</option><option>2</option><option>3</option></select></td></tr>
+<tr><th>メールアドレス<span class="badge">必須</span></th><td><input type="email" name="email" required></td></tr>
+<tr><th>電話番号<span class="badge">必須</span></th><td><input type="tel" name="tel" required></td></tr>
+<tr><th>現所属<span class="badge any">任意</span></th><td><input type="text" name="belongs"></td></tr>
+<tr><th>資格名<span class="badge any">任意</span></th><td><input type="text" name="certificate"></td></tr>
+<tr><th>志望動機<span class="badge">必須</span></th><td><textarea name="why" required></textarea></td></tr>
+</table>
+<label><input type="checkbox" name="privacy" required> 個人情報の取り扱いに同意します</label>
+<p><button type="submit">応募する</button></p>
+</form></html>

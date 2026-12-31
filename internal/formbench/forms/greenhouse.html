@@ -1,0 +1,48 @@
+<!doctype html><meta charset="utf-8"><title>Job Application for Software Engineer at Northwind</title>
+<style>.visually-hidden{position:absolute;width:1px;height:1px;opacity:0}.select__menu{border:1px solid #ccc}.field{margin:8px 0}</style>
+<h1>Software Engineer</h1><p>San Francisco, United States</p>
+<form id="application-form" method="post" action="/submit/greenhouse" enctype="multipart/form-data">
+<div class="field"><label for="first_name">First Name<span class="required">*</span></label><input id="first_name" name="first_name" type="text" aria-required="true"></div>
+<div class="field"><label for="last_name">Last Name<span class="required">*</span></label><input id="last_name" name="last_name" type="text" aria-required="true"></div>
+<div class="field"><label for="email">Email<span class="required">*</span></label><input id="email" name="email" type="text" aria-required="true"></div>
+<div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+<div class="field"><label id="country-label" for="country">Country<span class="required">*</span></label>
+  <div class="select__control"><input id="country" role="combobox" aria-labelledby="country-label" aria-expanded="false" aria-required="true" autocomplete="off"></div>
+  <input type="hidden" name="country" id="country-value">
+  <div class="select__menu" id="country-menu" hidden></div></div>
+<div class="field file-upload"><div class="label" id="resume-label">Resume/CV<span class="required">*</span></div>
+  <button type="button" onclick="document.getElementById('resume').click()">Attach</button>
+  <input type="file" id="resume" name="resume" class="visually-hidden" aria-labelledby="resume-label" aria-required="true"></div>
+<div class="field file-upload"><div class="label" id="cover-label">Cover Letter</div>
+  <button type="button" onclick="document.getElementById('cover_letter').click()">Attach</button>
+  <input type="file" id="cover_letter" name="cover_letter" class="visually-hidden" aria-labelledby="cover-label"></div>
+<div class="field"><label for="question_1">LinkedIn Profile</label><input id="question_1" name="linkedin" type="text"></div>
+<div class="field"><label for="question_2">Website</label><input id="question_2" name="website" type="text"></div>
+<div class="field"><label for="question_3">Are you legally authorized to work in the United States?<span class="required">*</span></label>
+  <select id="question_3" name="authorized" aria-required="true"><option value="">Select...</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="question_4">Will you now or in the future require sponsorship for employment visa status?<span class="required">*</span></label>
+  <select id="question_4" name="sponsorship" aria-required="true"><option value="">Select...</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="question_5">Why are you interested in this role?<span class="required">*</span></label><textarea id="question_5" name="why" aria-required="true"></textarea></div>
+<h3>Voluntary Self-Identification</h3>
+<div class="field"><label for="gender">Gender</label><select id="gender" name="gender"><option value="">Select...</option><option>Male</option><option>Female</option><option>Decline To Self Identify</option></select></div>
+<div class="field"><label for="race">Race</label><select id="race" name="race"><option value="">Select...</option><option>Asian</option><option>White</option><option>Two or More Races</option><option>Decline To Self Identify</option></select></div>
+<div class="field"><label for="veteran_status">Veteran Status</label><select id="veteran_status" name="veteran"><option value="">Select...</option><option>I am not a protected veteran</option><option>I identify as one or more of the classifications of a protected veteran</option><option>I don't wish to answer</option></select></div>
+<div class="field"><label for="disability_status">Disability Status</label><select id="disability_status" name="disability"><option value="">Select...</option><option>Yes, I have a disability, or have had one in the past</option><option>No, I do not have a disability and have not had one in the past</option><option>I do not want to answer</option></select></div>
+<button type="submit">Submit application</button>
+</form>
+<script>
+// A typeahead dropdown: the list only exists while it is open, and choosing sets a hidden value.
+const cb = document.getElementById("country"), menu = document.getElementById("country-menu"), val = document.getElementById("country-value");
+const countries = ["Canada", "Germany", "India", "United Kingdom", "United States"];
+function open() {
+  menu.innerHTML = ""; menu.hidden = false; cb.setAttribute("aria-expanded", "true");
+  countries.filter(c => c.toLowerCase().includes(cb.value.toLowerCase())).forEach(c => {
+    const o = document.createElement("div"); o.className = "select__option"; o.setAttribute("role", "option"); o.textContent = c;
+    o.addEventListener("mousedown", e => e.preventDefault());
+    o.addEventListener("click", () => { cb.value = c; val.value = c; menu.hidden = true; cb.setAttribute("aria-expanded", "false"); });
+    menu.appendChild(o);
+  });
+}
+cb.addEventListener("focus", open); cb.addEventListener("click", open); cb.addEventListener("input", () => { val.value = ""; open(); });
+document.getElementById("application-form").addEventListener("submit", e => { if (!val.value) { e.preventDefault(); document.body.insertAdjacentHTML("beforeend", '<div role="alert">Country is required</div>'); } });
+</script>

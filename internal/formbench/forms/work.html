@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><title>Support Engineer - Quarry Lane</title>
+<style>.row{margin:10px 0}</style>
+<h1>Support Engineer</h1><p>Denver, Colorado, United States</p>
+<form method="post" action="/submit/alert"><p>Job Alert. Finish your job alert by choosing from the lists below.</p>
+<label>Categories <select name="cat"><option>Trades</option><option>Office</option></select></label><label>Places <select name="place"><option>Denver</option><option>Boulder</option></select></label>
+<label>First Name <input name="af" required></label><label>Last Name <input name="al" required></label><label>Email <input name="ae" type="email" required></label><button type="submit">Send</button></form>
+<form method="post" action="/submit/work" enctype="multipart/form-data">
+<h3>Information</h3>
+<div class="row"><label for="a">First Name (required)</label><input id="a" name="first" required></div>
+<div class="row"><label for="b">Last Name (required)</label><input id="b" name="last" required></div>
+<div class="row"><label for="c">Email Address (required)</label><input id="c" name="email" required></div>
+<div class="row"><label for="w">Website</label><input id="w" name="site"></div>
+<div class="row"><label for="land">Country<div aria-haspopup="listbox" class="picker-container"><div class="picker-input"><div class="picker-single-value" id="shown">United States</div><input id="land" type="text" aria-autocomplete="list" autocomplete="off"></div><div id="lands"></div></div></label><input type="hidden" name="country" value="United States" id="land-value"></div>
+<div class="row"><label for="d">Resume (required)</label><input id="d" type="file" name="resume" required></div>
+<h3>Work History</h3>
+<div class="row"><label for="e">Company Name (required)</label><input id="e" name="employer" required></div>
+<div class="row"><label for="f">Position</label><input id="f" name="position"></div>
+<div class="row"><label for="g">Company Website</label><input id="g" name="employer_site"></div>
+<div class="row"><label for="h">Company Phone Number</label><input id="h" name="employer_phone"></div>
+<div class="row"><label for="i">City (required)</label><input id="i" name="employer_city" required></div>
+<div class="row"><label>Start Date</label><select name="from_year"><option value="">Year</option><option>2026</option><option>2025</option></select><select name="from_month"><option value="">Month</option><option>1</option><option>2</option></select></div>
+<div class="row"><label for="k">End Date</label><input id="k" name="to"></div>
+<div class="row"><label for="s1">Starting Salary</label><input id="s1" name="old_salary"></div>
+<div class="row"><label><input type="checkbox" name="keep"> I agree that you can keep my data for an extended time period so that it will be easier for you to contact me about job opportunities</label></div>
+<button type="submit">Submit Application</button>
+</form>
+<script>
+// A list that is drawn while somebody types, inside its own label, and starts with another country.
+const land = document.getElementById("land"), lands = document.getElementById("lands");
+land.addEventListener("input", () => {
+  lands.innerHTML = "";
+  for (const c of ["India", "Indonesia", "United States"]) if (c.toLowerCase().startsWith(land.value.toLowerCase())) {
+    const o = document.createElement("div"); o.className = "picker-option"; o.textContent = c; lands.append(o);
+    o.addEventListener("click", (e) => { e.preventDefault(); document.getElementById("shown").textContent = c; document.getElementById("land-value").value = c; land.value = ""; lands.innerHTML = ""; });
+  }
+});
+</script>

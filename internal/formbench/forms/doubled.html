@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><title>Data Engineer - Harbour &amp; Pine</title>
+<style>.row{margin:10px 0}.drawn input{border:1px solid #999}.menu{border:1px solid #999;width:200px;background:#fff}.away{position:absolute;opacity:0;width:0;height:0;border:0;padding:0}</style>
+<h1>Data Engineer</h1><p>Austin, Texas, United States</p>
+<form method="post" action="/submit/doubled" enctype="multipart/form-data">
+<div class="row"><div><div><div><label>First Name <span>*</span></label></div></div><div><div><div>
+  <select name="salutation"><option value="">-None-</option><option>Mr.</option><option>Ms.</option></select>
+  <input type="text" name="first" required></div></div></div></div></div>
+<div class="row"><div><div><div><label>Last Name <span>*</span></label></div></div><div><div><div><input type="text" name="last" required><input type="text" name="kept_by_page" hidden></div></div></div></div></div>
+<div class="row"><label for="em">Email <span>*</span></label><input id="em" type="text" name="email" required></div>
+<div class="row"><label for="ph">Phone <span>*</span></label><select id="cc" aria-label="Country code"><option value="1">+1</option><option value="91" selected>+91</option></select><input id="ph" type="tel" name="phone" required></div>
+<div class="row"><label for="ct">Country <span>*</span></label><select id="ct" name="country" class="away" tabindex="-1"><option value=""></option><option value="us">United States</option><option value="in">India</option></select><div class="drawn"><input type="text" autocomplete="off" placeholder="Select an option"></div></div>
+<div class="row" id="town"><label for="ci">City <span>*</span></label><input id="ci" name="city" required></div>
+<div class="row"><label for="hr">How did you hear about us?</label><select id="hr" name="source" class="away" tabindex="-1"><option value=""></option><option value="w">Company website</option><option value="f">Friend</option></select><div class="drawn"><input type="text" autocomplete="off" placeholder="Select an option"></div></div>
+<div class="row"><span>Resume *</span> <button type="button" id="attach" aria-haspopup="true">Add Resume</button><div id="menu" class="menu dropdown" hidden></div></div>
+<div class="row" role="group"><b id="q1">Office policy *</b><p class="help-text">This role is in our Austin office five days a week. Can you do that?</p><label><input type="radio" name="office" value="Yes" required>Yes</label><label><input type="radio" name="office" value="No">No</label></div>
+<div class="row"><label for="cl">Are you eligible to obtain a government security clearance, now or with sponsorship? <span>*</span></label><select id="cl" name="clearance" required><option value="">Select an option</option><option>Yes</option><option>No</option></select></div>
+<div class="row"><label for="bo">Do you have the right to work in the United States, and will you need visa sponsorship? <span>*</span></label><select id="bo" name="both" required><option value="">Select an option</option><option>Yes</option><option>No</option></select></div>
+<div class="row"><label for="qn">Qualification name</label><input id="qn" name="qualification"></div>
+<div class="row"><label for="sms"><input id="sms" type="checkbox" name="texts"> I would like to receive updates about my application by text message on my mobile number.</label></div>
+<textarea name="g-recaptcha-response" style="width:10px;height:10px"></textarea>
+<button type="submit">Submit application</button>
+</form>
+<script>
+// A drawn dropdown over a hidden list: what is typed in the box alone chooses nothing.
+document.querySelectorAll(".drawn input").forEach((box) => {
+  const list = box.closest(".row").querySelector("select");
+  list.addEventListener("change", () => { box.value = list.selectedOptions[0].text; });
+  box.addEventListener("blur", () => { if (!list.value) box.value = ""; });
+});
+// Another country draws the address anew, and what was typed there is gone.
+document.getElementById("ct").addEventListener("change", () => setTimeout(() => {
+  document.getElementById("town").innerHTML = '<label for="ci">City <span>*</span></label><input id="ci" name="city" required>';
+}, 700));
+// The file field only exists while the menu is open.
+document.getElementById("attach").addEventListener("click", () => {
+  const m = document.getElementById("menu"); m.hidden = !m.hidden;
+  if (!m.querySelector("input")) m.innerHTML = '<label>Choose a file<input type="file" name="resume"></label>';
+});
+</script>

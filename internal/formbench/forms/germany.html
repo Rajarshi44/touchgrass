@@ -1,0 +1,23 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Softwareentwickler (m/w/d) - Lindenau Werke</title>
+<style>.zeile{margin:10px 0}</style>
+<h1>Softwareentwickler (m/w/d)</h1><p>Leipzig, Deutschland</p>
+<div id="cookie-banner"><b>Cookies</b><label><input type="checkbox" name="ck" checked>Statistik</label><select name="cklang"><option>Deutsch</option><option>English</option></select><button type="button">Alle akzeptieren</button></div>
+<a href="#" id="go" onclick="document.getElementById('f').hidden=false;this.remove();return false">Zum Bewerbungsformular</a>
+<form id="f" hidden method="post" action="/submit/germany" enctype="multipart/form-data">
+<div class="zeile"><label for="cv">Vollständige Bewerbungsunterlagen *</label> <input id="cv" type="file" name="lebenslauf" required></div>
+<div class="zeile"><label for="an">Anrede *</label> <select id="an" name="anrede" required><option value="">Bitte wählen</option><option>Frau</option><option>Herr</option><option>Keine Angabe</option></select></div>
+<div class="zeile"><label for="vn">Vorname *</label> <input id="vn" name="vorname" required></div>
+<div class="zeile"><label for="nn">Nachname *</label> <input id="nn" name="nachname" required></div>
+<div class="zeile"><label for="em">E-Mail *</label> <input id="em" type="email" name="mail" required></div>
+<div class="zeile"><label for="mo">Mobilnummer</label> <select id="vw" name="vorwahl" aria-label="Ländervorwahl"><option value="49" data-calling-code="49">Deutschland</option><option value="43" data-calling-code="43">Österreich</option><option value="91" data-calling-code="91">Indien</option></select> <input id="mo" type="tel" name="mobil"></div>
+<div class="zeile"><label for="te">Telefon</label> <input id="te" name="telefon"></div>
+<div class="zeile"><label for="qu">Wie hast du diese Stelle gefunden? *</label> <select id="qu" name="quelle" required><option value="">Bitte wählen</option><option>Homepage</option><option>LinkedIn</option><option>Messe</option></select></div>
+<div class="zeile"><label for="ge">Gewünschtes Jahresgehalt *</label> <input id="ge" name="gehalt" required></div>
+<div class="zeile"><label for="be">Bemerkungen (optional)</label> <textarea id="be" name="bemerkung"></textarea></div>
+<div class="zeile"><p>Ich habe die Datenschutzerklärung gelesen und erteile die Einwilligung in die Verarbeitung meiner Daten.</p><label><input type="radio" name="datenschutz" value="ja" required> Ja</label> <label><input type="radio" name="datenschutz" value="nein"> Nein</label></div>
+<button type="submit">Bewerbung absenden</button>
+</form>
+<script>
+// Some forms speak in message boxes. They must not stop anything.
+document.getElementById("cv").addEventListener("change", () => alert("Die Datei wurde hinzugefügt."));
+</script></html>

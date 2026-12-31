@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><title>Junior Developer - Litware</title>
+<h1>Junior Developer</h1><p>London, United Kingdom</p>
+<form method="post" action="/submit/workable" enctype="multipart/form-data">
+<h2>Personal information</h2>
+<div><label for="firstname"><span>First name</span><strong>*</strong></label><input id="firstname" name="firstname" required></div>
+<div><label for="lastname"><span>Last name</span><strong>*</strong></label><input id="lastname" name="lastname" required></div>
+<div><label for="email"><span>Email</span><strong>*</strong></label><input id="email" name="email" type="email" required></div>
+<div><label for="phone"><span>Phone</span></label><input id="phone" name="phone" type="tel"></div>
+<div><label for="address"><span>Address</span></label><input id="address" name="address"></div>
+<h2>Profile</h2>
+<div><label for="resume"><span>Resume</span><strong>*</strong></label><div data-ui="resume"><input id="resume" name="resume" type="file" required><p>Upload a file or drag and drop here</p></div></div>
+<div><label for="summary"><span>Summary</span></label><textarea id="summary" name="summary"></textarea></div>
+<h2>Details</h2>
+<div><label for="cover_letter"><span>Cover letter</span></label><textarea id="cover_letter" name="cover_letter"></textarea></div>
+<fieldset><legend>Do you have the right to work in the United Kingdom?<strong>*</strong></legend>
+  <label><input type="radio" name="right_to_work" value="yes" required> Yes</label><label><input type="radio" name="right_to_work" value="no"> No</label></fieldset>
+<div><label for="salary"><span>Salary expectations</span><strong>*</strong></label><input id="salary" name="salary" required></div>
+<div><label for="linkedin"><span>LinkedIn profile</span></label><input id="linkedin" name="linkedin"></div>
+<div><label for="refs"><span>Please give the names of two referees</span><strong>*</strong></label><input id="refs" name="referees" required></div>
+<div><label><input type="checkbox" name="gdpr" required> I agree to Litware's data protection policy and consent to my data being kept for 12 months<strong>*</strong></label></div>
+<button type="submit" data-ui="apply-button">Submit application</button>
+</form>
