@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>touchgrass</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <span class="brand">touch<b>grass</b></span>
+    <span id="conn" class="conn" hidden></span>
+  </header>
+  <main id="view" aria-live="polite"><p class="muted">Loading…</p></main>
+  <footer class="foot">
+    <button id="open-dash" class="link" type="button" hidden>Open dashboard</button>
+    <button id="disconnect" class="link" type="button" hidden>Disconnect</button>
+  </footer>
+  <script src="lib.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

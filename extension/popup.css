@@ -1,0 +1,59 @@
+:root {
+  --bg: #f6f7f4; --panel: #ffffff; --ink: #18201b; --muted: #5b665f; --line: #e1e6e0;
+  --green: #1f6f4a; --green-soft: #e3f3e9; --amber: #a15c00; --amber-soft: #fdf1dc;
+  --red: #a32626; --red-soft: #fbe6e6; --blue: #234e8c; --blue-soft: #e6eefa;
+  font-family: ui-sans-serif, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px; line-height: 1.45; color: var(--ink); background: var(--bg);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111613; --panel: #18201b; --ink: #e8efe9; --muted: #9aa7a0; --line: #2a352e;
+    --green: #5cc790; --green-soft: #1b3326; --amber: #f0b45a; --amber-soft: #3a2c14; --red: #f08a8a; --red-soft: #3b1d1d;
+    --blue: #8fb3ef; --blue-soft: #1b2a40; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; width: 360px; min-height: 160px; }
+.top { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px 8px; }
+.brand { font-size: 17px; letter-spacing: -.01em; }
+.brand b { color: var(--green); }
+.conn { font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+.conn::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+.conn.off::before { background: var(--red); }
+main { padding: 0 16px 8px; display: grid; gap: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; }
+.card h1 { font-size: 15px; margin: 0; line-height: 1.3; }
+.card h2 { font-size: 13px; margin: 0; color: var(--muted); font-weight: 600; }
+.sub { color: var(--muted); font-size: 13px; }
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+.note { border-radius: 10px; padding: 8px 10px; font-size: 13px; }
+.note.amber { background: var(--amber-soft); color: var(--amber); }
+.note.red { background: var(--red-soft); color: var(--red); }
+.note.green { background: var(--green-soft); color: var(--green); }
+.note.blue { background: var(--blue-soft); color: var(--blue); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--bg); border: 1px solid var(--line); }
+.pill.green { background: var(--green-soft); color: var(--green); border-color: transparent; }
+.score { font-size: 22px; font-weight: 700; color: var(--green); }
+button { font: inherit; cursor: pointer; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); padding: 7px 12px; }
+button:hover { border-color: var(--muted); }
+button.primary { background: var(--green); border-color: var(--green); color: #fff; font-weight: 600; }
+@media (prefers-color-scheme: dark) { button.primary { color: #0d1410; } }
+button.primary-soft { background: var(--green-soft); border-color: transparent; color: var(--green); font-weight: 600; }
+.details { display: grid; grid-template-columns: auto 1fr auto; gap: 6px 10px; align-items: center; }
+.details .val { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+button.copy { padding: 3px 9px; font-size: 12px; }
+button.wide { width: 100%; padding: 9px 12px; }
+button:disabled { opacity: .55; cursor: default; }
+button.link { border: 0; background: none; padding: 0; color: var(--green); text-decoration: underline; font-size: 12.5px; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+label.check { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; color: var(--muted); }
+label.check input { margin-top: 3px; }
+input[type="text"], input[type="password"], input[type="number"] { font: inherit; width: 100%; padding: 7px 9px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+ol.steps { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+ul.plain { margin: 0; padding-left: 18px; }
+.foot { display: flex; justify-content: space-between; padding: 6px 16px 12px; }
+.spin { display: inline-block; width: 12px; height: 12px; border: 2px solid var(--line); border-top-color: var(--green); border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -2px; margin-right: 6px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
