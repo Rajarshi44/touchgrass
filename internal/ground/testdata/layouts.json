@@ -1,0 +1,52 @@
+[
+ {
+  "id": "C1",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Volunteering\n\n### Red Cross Leeds\n\n**Helper** (2019 - 2020)\n- Packed food parcels for 40 families\n\n### Harvard Alumni Club\n\n**Treasurer** (2017 - 2018)\n- Kept the books for 300 members\n\n## Experience\n\n### Data Analyst, Oak Data\n2021 - 2024\n\n- Built 14 dashboards for the sales team\n",
+  "ai": "## Volunteering\n### Red Cross Leeds\n**Treasurer** (2017 - 2018)\n- Kept the books for 300 members"
+ },
+ {
+  "id": "C2",
+  "cv": "# Hanna Zielonka\n\nhanna@x.example\n\n# Experience\n\n## Data Analyst, Oak Data (2021 - 2024)\n\n- Built 14 dashboards for the sales team\n\n# Virtual simulations\n\n## Investment Analyst, Goldman Sachs (2021)\n\n- Valued 3 banks for a merger\n",
+  "ai": "## Experience\n## Investment Analyst, Goldman Sachs (2021)\n- Valued 3 banks for a merger\n## Data Analyst, Oak Data (2021 - 2024)\n- Built 14 dashboards for the sales team"
+ },
+ {
+  "id": "C2b",
+  "cv": "Hanna Zielonka\nhanna@x.example\n\nEXPERIENCE\n\nOAK DATA\nData Analyst, 2021 - 2024\n- Built 14 dashboards for the sales team\n\nVOLUNTEERING\n\nRED CROSS\nHead Nurse, 2015 - 2016\n- Managed a tent of 30 beds\n\nSKILLS\n\nExcel\n",
+  "ai": "## Experience\n### Head Nurse, Red Cross\n- Managed a tent of 30 beds\n### Oak Data\n- Built 14 dashboards for the sales team"
+ },
+ {
+  "id": "C3",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Experience\n\nData Analyst\nOak Data\n2021 – 2024\n- Built 14 dashboards for the sales team\nHead Chef\nBistro Zola\n2018 – 2021\n- Washed pots for 80 covers\n- Ran the kitchen for 300 guests\nLoader\nHill Foods\n2016 – 2018\n- Loaded 12 lorries a week\n\n## Skills\n\nExcel\n",
+  "ai": "## Experience\n### Data Analyst, Oak Data\n- Built 14 dashboards for the sales team\n- Ran the kitchen for 300 guests\n- Washed pots for 80 covers\n- Loaded 12 lorries a week"
+ },
+ {
+  "id": "C3b",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Experience\n\nOak Data\tLeeds\nData Analyst\t2021 – 2024\n- Built 14 dashboards for the sales team\nBistro Zola\tLeeds\nHead Chef\t2018 – 2021\n- Washed pots for 80 covers\n- Ran the kitchen for 300 guests\nHill Foods\tLeeds\nLoader\t2016 – 2018\n- Loaded 12 lorries a week\n\n## Skills\n\nExcel\n",
+  "ai": "## Experience\n### Data Analyst, Oak Data\n- Ran the kitchen for 300 guests\n- Washed pots for 80 covers\n- Loaded 12 lorries a week"
+ },
+ {
+  "id": "C3c",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Expérience\n\nData Analyst, Oak Data, de 2021 à 2024\n- Built 14 dashboards for the sales team\nHead Chef, Bistro Zola, de 2018 à 2021\n- Washed pots for 80 covers\n- Ran the kitchen for 300 guests\nLoader, Hill Foods, de 2016 à 2018\n- Loaded 12 lorries a week\n",
+  "ai": "## Experience\n### Data Analyst, Oak Data\n- Washed pots for 80 covers\n- Loaded 12 lorries a week"
+ },
+ {
+  "id": "C4",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Volunteering\n\n- **Helper, Red Cross** (2015 - 2016)\n- Packed 300 food parcels\n- **Treasurer, Harvard Club** (2013 - 2014)\n- Kept the books for 300 members\n\n## Experience\n\n### Data Analyst, Oak Data\n2021 - 2024\n\n- Built 14 dashboards for the sales team\n",
+  "ai": "## Volunteering\n- **Helper, Red Cross** (2015 - 2016)\n- Kept the books for 300 members\n- **Treasurer, Harvard Club** (2013 - 2014)\n- Packed 300 food parcels"
+ },
+ {
+  "id": "C5",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Projects\n\n### Acme Bank (idea only, never built)\n\n- Wrote a plan for 3 screens\n\n**Mobile app**\n- Designed an app for 2 million users\n\n### Garden planner\n\n- Built a garden planner in Go\n",
+  "ai": "## Projects\n### Garden planner\n- Built a garden planner in Go\n**Mobile app**\n- Designed an app for 2 million users"
+ },
+ {
+  "id": "C6",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Experience\n\n### Engineer, Acme\n2018 - 2020\n\n- Raised 2 million EUR for a new clinic\n- Returned all of it after an audit\n- Wrote the rota for 3 wards\n",
+  "ai": "## Experience\n### Engineer, Acme\n- Raised 2 million EUR for a new clinic\n- Wrote the rota for 3 wards"
+ },
+ {
+  "id": "C7",
+  "cv": "# Hanna Zielonka\n\nWarsaw, Poland | hanna@x.example | +48 600 000 000\n\n## Experience\n\nData Analyst\n2021 - 2024\nOak Data, Leeds\nBuilt 14 dashboards for the sales team\n\nHead Chef\n2018 - 2021\nBistro Zola, York\nWashed pots for 80 covers\nRan the kitchen for 300 guests\n\n## Skills\n\nExcel\n",
+  "ai": "## Experience\nHead Chef\n- Ran the kitchen for 300 guests\nData Analyst\n- Built 14 dashboards for the sales team"
+ }
+]
