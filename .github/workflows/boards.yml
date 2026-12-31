@@ -1,0 +1,40 @@
+# Keeps the list of companies growing by itself. Every day it reads the public student job
+# lists, and on Mondays also Common Crawl, for company job boards touchgrass does not know
+# yet. Boards that have open jobs now are committed straight to this repository. It only ever
+# adds boards, and commits only when the tests pass with the new list.
+name: update-sources
+on:
+  schedule:
+    - cron: "10 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update-sources
+jobs:
+  update:
+    if: github.repository == 'Rajarshi44/touchgrass' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - run: go run ./cmd/touchgrass index discover --lists
+      - name: Look through Common Crawl (Mondays, or when started by hand)
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%u)" = 1 ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            go run ./cmd/touchgrass index discover --add
+          fi
+      - run: go test ./index/... ./internal/ats
+      - name: Commit the new companies
+        run: |
+          if [ -z "$(git status --porcelain -- index)" ]; then echo "No new companies today."; exit 0; fi
+          n=$(git diff --numstat -- index/boards-found.yml | cut -f1)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index/boards-found.yml index/README.md
+          git commit -m "Add $n company job boards"
+          git pull --rebase
+          git push

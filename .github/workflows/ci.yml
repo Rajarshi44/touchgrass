@@ -1,0 +1,41 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: gofmt
+        if: runner.os == 'Linux'
+        run: test -z "$(gofmt -l .)" || (gofmt -l . && exit 1)
+      - run: go vet ./...
+      - run: go test ./...
+      - run: go build ./cmd/touchgrass
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test
+        working-directory: extension
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t touchgrass .
+      - name: The PDF browser starts inside the container
+        run: docker run --rm --entrypoint touchgrass-browser touchgrass --version
+      - name: The dashboard answers
+        run: |
+          docker run -d --name tg -p 127.0.0.1:7777:7777 touchgrass
+          for i in $(seq 30); do curl -fsS http://127.0.0.1:7777/ -o /dev/null && exit 0; sleep 1; done
+          docker logs tg; exit 1

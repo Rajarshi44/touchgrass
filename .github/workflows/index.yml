@@ -1,0 +1,26 @@
+# Rebuilds the shared job index each night from the public boards in index/*.yml
+# and publishes it as the file touchgrass downloads during a scan. It reads only public
+# job-board APIs; nothing about any user is involved.
+name: job-index
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - run: go build -o touchgrass ./cmd/touchgrass
+      - run: ./touchgrass index build --out jobs.json.gz
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view job-index >/dev/null 2>&1 || gh release create job-index --title "Job index" --notes "The shared job index, rebuilt nightly from index/*.yml. touchgrass downloads jobs.json.gz during a scan." --latest=false
+          gh release upload job-index jobs.json.gz --clobber
