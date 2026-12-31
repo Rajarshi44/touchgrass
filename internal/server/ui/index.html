@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>touchgrass</title>
+<link rel="icon" href="/icon.svg">
+<link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/"><img src="/icon.svg" alt="" width="28" height="28">touchgrass</a>
+    <button class="primary" id="add-open">Add a job</button>
+    <div class="links">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/jobs" data-nav="jobs">Jobs</a>
+      <a href="#/internships" data-nav="internships">Internships</a>
+      <a href="#/applications" data-nav="applications">Applications</a>
+      <a href="#/companies" data-nav="companies">Companies</a>
+      <a href="#/cv" data-nav="cv">CV</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </div>
+    <div class="side-foot">
+      <div id="scan-state" aria-live="polite"></div>
+      <div id="engine-pill"></div>
+      <button class="link" id="theme-btn">Dark theme</button>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<dialog id="add-box" aria-labelledby="add-title">
+  <form method="dialog" class="row spread"><h2 id="add-title">Add a job</h2><button class="link" value="x">Close</button></form>
+  <p class="muted">Paste the link to any posting. touchgrass reads it and checks it against your CV.</p>
+  <form id="add-form">
+    <label for="add-url">Link</label>
+    <input id="add-url" type="url" placeholder="https://" required>
+    <label class="tick"><input type="checkbox" id="add-score" checked> Score it with AI too</label>
+    <button class="primary" type="submit">Add job</button>
+  </form>
+  <details><summary>No link? Paste the text</summary>
+    <form id="add-text">
+      <label for="t-company">Company</label><input id="t-company" required>
+      <label for="t-title">Job title</label><input id="t-title" required>
+      <label for="t-place">Place</label><input id="t-place" placeholder="City and country, or Remote">
+      <label for="t-text">Description</label><textarea id="t-text" required></textarea>
+      <label class="tick"><input type="checkbox" id="t-score" checked> Score it with AI too</label>
+      <button type="submit">Add job</button>
+    </form>
+  </details>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/core.js"></script>
+<script src="/home.js"></script>
+<script src="/jobs.js"></script>
+<script src="/job.js"></script>
+<script src="/practice.js"></script>
+<script src="/reach.js"></script>
+<script src="/applications.js"></script>
+<script src="/internships.js"></script>
+<script src="/companies.js"></script>
+<script src="/company.js"></script>
+<script src="/settings.js"></script>
+<script src="/cvlook.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
