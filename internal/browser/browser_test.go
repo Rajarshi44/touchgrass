@@ -11,6 +11,7 @@ import (
 	"time"
 
 	"github.com/Rajarshi44/touchgrass/internal/cv"
+	"github.com/Rajarshi44/touchgrass/internal/testdir"
 )
 
 // Needs a local Chrome-family browser; skipped without one.
@@ -39,7 +40,7 @@ func TestDriveAPage(t *testing.T) {
 
 	ctx, cancel := context.WithTimeout(context.Background(), 60*time.Second)
 	defer cancel()
-	b, err := Launch(ctx, Options{Exe: exe, Profile: filepath.Join(t.TempDir(), "profile")})
+	b, err := Launch(ctx, Options{Exe: exe, Profile: testdir.New(t)})
 	if err != nil {
 		t.Fatal(err)
 	}

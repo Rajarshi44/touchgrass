@@ -14,6 +14,7 @@ import (
 	"github.com/Rajarshi44/touchgrass/internal/apply"
 	"github.com/Rajarshi44/touchgrass/internal/browser"
 	"github.com/Rajarshi44/touchgrass/internal/cv"
+	"github.com/Rajarshi44/touchgrass/internal/testdir"
 )
 
 // Every pretend employer checks applications the way a real one does. touchgrass has to get a
@@ -25,7 +26,7 @@ func TestEmployersRules(t *testing.T) {
 	}
 	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Minute)
 	defer cancel()
-	dir := t.TempDir()
+	dir := testdir.New(t)
 	resume := filepath.Join(dir, resumeName)
 	os.WriteFile(resume, append([]byte("%PDF-1.4\n"), bytes.Repeat([]byte("x"), 60<<10)...), 0o600)
 	b, err := browser.Launch(ctx, browser.Options{Exe: exe, Profile: filepath.Join(dir, "profile")})

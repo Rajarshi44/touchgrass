@@ -13,6 +13,7 @@ import (
 
 	"github.com/Rajarshi44/touchgrass/internal/config"
 	"github.com/Rajarshi44/touchgrass/internal/store"
+	"github.com/Rajarshi44/touchgrass/internal/testdir"
 	"github.com/Rajarshi44/touchgrass/internal/workspace"
 )
 
@@ -73,7 +74,7 @@ func newApp(t *testing.T, aiURL string) *App {
 	t.Helper()
 	t.Setenv("TOUCHGRASS_BROWSER", filepath.Join(t.TempDir(), "no-browser")) // keep tests from launching Chrome
 	t.Setenv("TOUCHGRASS_KEYS_FILE", "")
-	dir := t.TempDir()
+	dir := testdir.New(t)
 	ws, _, err := workspace.Init(dir, map[string]string{workspace.Marker: config.SettingsTemplate, "cv.md": testCV, ".gitignore": config.GitignoreTemplate})
 	if err != nil {
 		t.Fatal(err)

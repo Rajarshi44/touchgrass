@@ -35,7 +35,7 @@ Inside `internal`, by what they do:
 | CV and letters | `importcv`, `cv`, `write`, `ground` (nothing invented about the user) |
 | Applying | `apply`, `browser`, `formbench` (accuracy on model forms) |
 | After applying | `inbox`, `reach` (people to write to), `insights`, `wellbeing` |
-| Shared | `config`, `workspace`, `store`, `backup`, `llm`, `outbound`, `places`, `lang`, `textutil` |
+| Shared | `config`, `workspace`, `store`, `backup`, `llm`, `outbound`, `places`, `lang`, `textutil`, `testdir` (tests only) |
 
 ## Working on it
 

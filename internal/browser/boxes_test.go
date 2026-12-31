@@ -5,12 +5,12 @@ import (
 	"fmt"
 	"net/http"
 	"net/http/httptest"
-	"path/filepath"
 	"slices"
 	"testing"
 	"time"
 
 	"github.com/Rajarshi44/touchgrass/internal/cv"
+	"github.com/Rajarshi44/touchgrass/internal/testdir"
 )
 
 // While a message box is open a page stands still. touchgrass must close it, keep what it
@@ -27,7 +27,7 @@ func TestMessageBoxes(t *testing.T) {
 	defer srv.Close()
 	ctx, cancel := context.WithTimeout(context.Background(), 60*time.Second)
 	defer cancel()
-	b, err := Launch(ctx, Options{Exe: exe, Profile: filepath.Join(t.TempDir(), "profile")})
+	b, err := Launch(ctx, Options{Exe: exe, Profile: testdir.New(t)})
 	if err != nil {
 		t.Fatal(err)
 	}

@@ -14,6 +14,7 @@ import (
 
 	"github.com/Rajarshi44/touchgrass/internal/browser"
 	"github.com/Rajarshi44/touchgrass/internal/cv"
+	"github.com/Rajarshi44/touchgrass/internal/testdir"
 )
 
 func TestClassify(t *testing.T) {
@@ -141,7 +142,7 @@ func newTabs(t *testing.T, n int) (tabs []*browser.Tab) {
 		t.Skip("no browser installed")
 	}
 	ctx := context.Background()
-	b, err := browser.Launch(ctx, browser.Options{Exe: exe, Profile: filepath.Join(t.TempDir(), "profile")})
+	b, err := browser.Launch(ctx, browser.Options{Exe: exe, Profile: testdir.New(t)})
 	if err != nil {
 		t.Fatal(err)
 	}
