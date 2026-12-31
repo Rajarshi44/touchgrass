@@ -1,0 +1,24 @@
+# build output
+/touchgrass
+/touchgrass.exe
+/dist/
+*.test
+*.out
+
+# a workspace someone created inside the repo by mistake
+ai-keys.env
+.env
+.touchgrass/
+/cv.md
+/touchgrass.yml
+/companies.yml
+/output/
+/reports/
+
+# editor and tool state
+.claude/
+.impeccable/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp

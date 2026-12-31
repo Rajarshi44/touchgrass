@@ -1,0 +1,16 @@
+.git
+.github
+.claude
+.touchgrass
+dist
+docs
+extension
+output
+reports
+ai-keys.env
+.env
+cv.md
+touchgrass.yml
+companies.yml
+touchgrass
+touchgrass.exe
