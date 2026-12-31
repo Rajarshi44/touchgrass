@@ -1,0 +1,182 @@
+[
+ {
+  "n": 1,
+  "expected": "confirmation",
+  "company": "Liffey Trials",
+  "subject": "We've got your application"
+ },
+ {
+  "n": 2,
+  "expected": "confirmation",
+  "company": "Rheinblick Studienzentrum",
+  "subject": "Eingangsbestätigung Ihrer Bewerbung als Study Coordinator"
+ },
+ {
+  "n": 3,
+  "expected": "confirmation",
+  "company": "Polderzorg Research",
+  "subject": "Bedankt voor je sollicitatie"
+ },
+ {
+  "n": 4,
+  "expected": "confirmation",
+  "company": "Shannon Biometrics",
+  "subject": "Thank you for applying - R-20418 Data Coordinator"
+ },
+ {
+  "n": 5,
+  "expected": "confirmation",
+  "company": "Isar Onkologie",
+  "subject": "Ihre Bewerbung ist bei uns eingegangen"
+ },
+ {
+  "n": 6,
+  "expected": "interview",
+  "company": "Corrib Clinical",
+  "subject": "Clinical Data Coordinator - quick chat?"
+ },
+ {
+  "n": 7,
+  "expected": "interview",
+  "company": "Elbtal Klinikforschung",
+  "subject": "Einladung zum Vorstellungsgespräch"
+ },
+ {
+  "n": 8,
+  "expected": "interview",
+  "company": "Maasland Medisch",
+  "subject": "Kennismakingsgesprek"
+ },
+ {
+  "n": 9,
+  "expected": "interview",
+  "company": "Burren Bioscience",
+  "subject": "Next step in your application at Burren Bioscience"
+ },
+ {
+  "n": 10,
+  "expected": "interview",
+  "company": "Havelland CRO",
+  "subject": "Zweite Runde: Fachgespräch mit dem Datenmanagement"
+ },
+ {
+  "n": 11,
+  "expected": "interview",
+  "company": "Zuiderpark Trials",
+  "subject": "Uitnodiging sollicitatiegesprek Clinical Research Associate"
+ },
+ {
+  "n": 12,
+  "expected": "rejection",
+  "company": "Dunmore Health Research",
+  "subject": "Your application to Dunmore Health Research"
+ },
+ {
+  "n": 13,
+  "expected": "rejection",
+  "company": "Neckartal Pharma",
+  "subject": "Ihre Bewerbung als Clinical Data Manager"
+ },
+ {
+  "n": 14,
+  "expected": "rejection",
+  "company": "Waddenzee Onderzoek",
+  "subject": "Je sollicitatie bij Waddenzee Onderzoek"
+ },
+ {
+  "n": 15,
+  "expected": "rejection",
+  "company": "Glendalough Data",
+  "subject": "Re: Data coordinator interview"
+ },
+ {
+  "n": 16,
+  "expected": "rejection",
+  "company": "Ostsee Clinical",
+  "subject": "Rückmeldung zu Ihrer Bewerbung"
+ },
+ {
+  "n": 17,
+  "expected": "rejection",
+  "company": "Kilkenny MedTech",
+  "subject": "Update on your application"
+ },
+ {
+  "n": 18,
+  "expected": "documents",
+  "company": "Lahnufer Studien",
+  "subject": "Fehlende Unterlagen"
+ },
+ {
+  "n": 19,
+  "expected": "documents",
+  "company": "Wicklow Research Partners",
+  "subject": "Your application - two things we need"
+ },
+ {
+  "n": 20,
+  "expected": "documents",
+  "company": "Veluwe Data",
+  "subject": "Aanvullende gegevens nodig"
+ },
+ {
+  "n": 21,
+  "expected": "documents",
+  "company": "Moselhang Institut",
+  "subject": "Rückfrage zu Ihrer Bewerbung"
+ },
+ {
+  "n": 22,
+  "expected": "offer",
+  "company": "Curragh Clinical",
+  "subject": "Clinical Data Coordinator - good news"
+ },
+ {
+  "n": 23,
+  "expected": "offer",
+  "company": "Spreebogen Studien",
+  "subject": "Zusage und Vertragsunterlagen"
+ },
+ {
+  "n": 24,
+  "expected": "newsletter",
+  "company": "-",
+  "subject": "5 interview questions every data coordinator should know"
+ },
+ {
+  "n": 25,
+  "expected": "newsletter",
+  "company": "-",
+  "subject": "Unser Newsletter im Dezember"
+ },
+ {
+  "n": 26,
+  "expected": "newsletter",
+  "company": "Liffey Trials",
+  "subject": "A year at Liffey Trials: our 2026 in pictures"
+ },
+ {
+  "n": 27,
+  "expected": "job alert",
+  "company": "-",
+  "subject": "7 new jobs for \"clinical data coordinator\" in Ireland"
+ },
+ {
+  "n": 28,
+  "expected": "job alert",
+  "company": "-",
+  "subject": "Neue Stellen für Sie: Studienkoordinator (m/w/d) in Berlin"
+ },
+ {
+  "n": 29,
+  "expected": "job alert",
+  "company": "-",
+  "subject": "Nieuwe vacatures: clinical data in Utrecht"
+ },
+ {
+  "n": 30,
+  "expected": "test / assessment (invitation to a task)",
+  "company": "Achill Analytics",
+  "subject": "Short exercise for the Data Coordinator role"
+ }
+]
