@@ -23,7 +23,7 @@ Thanks for helping. The most useful contributions:
 | `internal/mcpserver` | The same features for AI tools |
 | `extension` | The browser extension |
 | `index` | The public list of company job boards. `boards.yml` is edited by hand, `boards-found.yml` is added to by a workflow |
-| `skills`, `.claude-plugin`, `.cursor`, `.vscode`, `.mcp.json`, `gemini-extension.json` | What AI tools need to connect to touchgrass |
+| `skills`, `bin`, `.claude-plugin`, `.codex-plugin`, `.cursor`, `.vscode`, `gemini-extension.json` | What AI tools need to connect to touchgrass. `bin/touchgrass` installs the program when a plugin starts without it |
 | `docs` | The guide, AI and MCP setup, and the form-filling results |
 
 Inside `internal`, by what they do:

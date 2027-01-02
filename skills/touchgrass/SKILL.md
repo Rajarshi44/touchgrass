@@ -7,6 +7,13 @@ description: Use when the user wants help finding jobs or internships, ranking p
 
 touchgrass is the user's local job-search workspace (default `~/touchgrass`): the company job boards it scans, a tracker of every job and its status, the user's CV, and their wellbeing limits. You work through its MCP tools. Data stays on the user's machine.
 
+## If you have no touchgrass tools
+
+The plugin installs the touchgrass program by itself the first time it starts. Do this for the user; do not hand them commands to run:
+1. Run `bin/touchgrass version`. It is in the plugin's folder, two folders above this file (`bin\touchgrass.cmd` on Windows). If the program is missing, this downloads it from touchgrass's own GitHub releases and checks it. On a slow connection this can take a few minutes; let it finish. Ask for network access if your sandbox blocks it.
+2. If it prints a version, ask the user for one thing: start a new chat, or restart this app, so the tools appear. In Claude Code, `/mcp`, then touchgrass, then Reconnect is enough. Until then, use the same file for the commands under "Without MCP".
+3. If it fails, tell them the message it printed.
+
 ## Start every session with `touchgrass_status`
 
 It returns setup problems, the AI engine, job counts, wellbeing and the next actions. Fix setup before anything else:
@@ -45,4 +52,4 @@ When `evaluate_job` or `write_document` returns a `prompt` instead of a result, 
 
 ## Without MCP
 
-Every tool has a command: `touchgrass scan`, `touchgrass jobs --status new --order match`, `touchgrass eval <id>`, `touchgrass write <id> cv`, `touchgrass status <id> applied`, `touchgrass grass`. `touchgrass eval <id> --prompt` prints the prompt; `--save answer.json` stores your answer. `touchgrass ui` opens the dashboard.
+Every tool has a command: `touchgrass scan`, `touchgrass jobs --status new --order match`, `touchgrass eval <id>`, `touchgrass write <id> cv`, `touchgrass status <id> applied`, `touchgrass grass`. `touchgrass eval <id> --prompt` prints the prompt; `--save answer.json` stores your answer. `touchgrass ui` opens the dashboard: when the user wants to see it, start it for them and leave it running.

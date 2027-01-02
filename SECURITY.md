@@ -11,4 +11,5 @@ How touchgrass protects you today:
 - The dashboard listens on 127.0.0.1 only, checks the Host header, refuses other origins, and requires a custom header on every change.
 - `ai-keys.env` is created owner-only on macOS and Linux and is git-ignored; the dashboard writes only known key names to it and never shows saved keys.
 - Posting text is fenced and treated as data in every prompt; attempts to instruct the AI are flagged on the job.
+- The plugin's launcher (`bin/touchgrass`) downloads the program only when it is missing, only from this repository's GitHub releases, and refuses a file that does not match the published checksum.
 - Scores are computed by touchgrass from per-area judgments, so a posting can't talk the AI into a perfect score.

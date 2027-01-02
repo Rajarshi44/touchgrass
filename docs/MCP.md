@@ -2,13 +2,17 @@
 
 touchgrass includes an MCP server. Connect it once and your AI tool can scan, rank, score, write and track for you, in plain words. With no API key set, your AI tool's own model does the thinking; touchgrass supplies the data, the prompts and the fact checks.
 
-**First install the binary** so `touchgrass` is on your PATH (see the README). The first time an AI tool starts the server, it creates `~/touchgrass` if you have no workspace yet. To use a different folder, set `TOUCHGRASS_HOME`.
+**The plugin for Claude Code and Codex installs everything.** The first time it starts, it downloads the touchgrass program for your system from this repository's [releases](https://github.com/Rajarshi44/touchgrass/releases), checks it against the published checksum and starts it. If touchgrass is already installed, it uses that one and downloads nothing. On a slow connection your AI tool may stop waiting and say that touchgrass failed. The download goes on by itself: give it a few minutes, then start a new chat, or choose touchgrass and Reconnect under `/mcp` in Claude Code.
 
-Every setup below runs the same command: `touchgrass mcp`.
+**For every other tool, first install the program** so `touchgrass` is on your PATH (see the README).
+
+The first start creates `~/touchgrass` if you have no workspace yet. To use a different folder, set `TOUCHGRASS_HOME`.
+
+Every setup below runs the same command: `touchgrass mcp`. The plugin does not replace a touchgrass you already have: to update the program, run the installer from the README again.
 
 ## Claude Code
 
-As a plugin (also installs the touchgrass skill):
+As a plugin (installs the program and the touchgrass skill too):
 ```
 /plugin marketplace add Rajarshi44/touchgrass
 /plugin install touchgrass@touchgrass
@@ -20,6 +24,14 @@ claude mcp add touchgrass --scope user -- touchgrass mcp
 
 ## Codex
 
+As a plugin (installs the program and the touchgrass skill too):
+```bash
+codex plugin marketplace add Rajarshi44/touchgrass
+codex plugin add touchgrass@touchgrass
+```
+In the Codex app you can do the same under Plugins. Start a new chat and ask: *"@touchgrass what should I do today?"*
+
+Or just the server, with touchgrass already installed:
 ```bash
 codex mcp add touchgrass -- touchgrass mcp
 ```

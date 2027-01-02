@@ -76,7 +76,7 @@ The rest, mostly questions about your skills and short essays, wait for you or f
 
 Finding, matching, checking rules and tracking need no AI. For scoring and writing, pick one:
 
-- **The AI tool you already use.** Add touchgrass to Claude Code, Codex, Cursor, Gemini CLI, VS Code and others as an [MCP server](docs/MCP.md), then ask: *"Find me five internships in Japan that sponsor visas."*
+- **The AI tool you already use.** Add the [touchgrass plugin](docs/MCP.md) to Claude Code or Codex: it installs the program by itself. Cursor, Gemini CLI, VS Code and others connect as an [MCP server](docs/MCP.md). Then ask: *"Find me five internships in Japan that sponsor visas."*
 - **An installed `claude`, `codex`, `gemini` or `opencode`,** which touchgrass can run for you once you say yes. It then counts against your plan there.
 - **An API key** from 13 providers, or a local model through Ollama or LM Studio. [Setup](docs/AI.md)
 
