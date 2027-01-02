@@ -1,0 +1,38 @@
+#!/bin/sh
+# Starts touchgrass for an AI tool's plugin, and installs it first when it is missing (macOS, Linux).
+# Windows uses touchgrass.cmd. Only the program itself may write to stdout: the AI tool reads it.
+set -eu
+here="$(CDPATH= cd "$(dirname "$0")" && pwd)"
+
+# Git Bash on Windows finds this file, not the .cmd.
+case "$(uname -s)" in MINGW* | MSYS* | CYGWIN*) MSYS_NO_PATHCONV=1 exec cmd /d /c "$(cygpath -w "$here/touchgrass.cmd")" "$@" ;; esac
+
+# Codex starts this inside the plugin's folder, which is no place to look for the user's data.
+[ "$(pwd -P)" != "$(cd "$here/.." && pwd -P)" ] || cd "$HOME"
+
+own="${TOUCHGRASS_BIN:-$HOME/.local/bin}/touchgrass"
+find_it() {
+  # Claude Code puts this folder on PATH, so this file must not find itself.
+  IFS=:
+  for dir in $PATH; do
+    if [ -n "$dir" ] && [ -f "$dir/touchgrass" ] && [ -x "$dir/touchgrass" ] && ! [ "$dir/touchgrass" -ef "$here/touchgrass" ]; then exe="$dir/touchgrass"; break; fi
+  done
+  unset IFS
+  if [ -z "$exe" ] && [ -x "$own" ]; then exe="$own"; fi
+}
+
+exe=""
+find_it
+if [ -z "$exe" ]; then
+  echo "touchgrass is not on this computer yet. Installing it, once." >&2
+  # AI tools stop waiting after a while (Claude Code after 30 seconds) and stop what they started. The
+  # install goes on without them, so that the next start finds the program.
+  log="$(mktemp)"
+  (trap '' HUP INT TERM; exec sh "$here/install-once.sh" "$own") </dev/null >"$log" 2>&1 &
+  wait $! || true
+  cat "$log" >&2
+  rm -f "$log"
+  find_it
+fi
+[ -n "$exe" ] || { echo "touchgrass could not be installed. Steps by hand: https://github.com/Rajarshi44/touchgrass#readme" >&2; exit 1; }
+exec "$exe" "$@"

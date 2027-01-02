@@ -12,6 +12,8 @@
     $base = if ($env:TOUCHGRASS_RELEASE) { $env:TOUCHGRASS_RELEASE } else { 'https://github.com/Rajarshi44/touchgrass/releases/latest/download' }
     $bin = if ($env:TOUCHGRASS_BIN) { $env:TOUCHGRASS_BIN } else { Join-Path $env:LOCALAPPDATA 'Programs\touchgrass' }
     $cpu = if ($env:PROCESSOR_ARCHITEW6432) { $env:PROCESSOR_ARCHITEW6432 } else { $env:PROCESSOR_ARCHITECTURE }
+    # Some AI tools start programs with only a few variables set.
+    if (-not $cpu) { $cpu = (Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager\Environment').PROCESSOR_ARCHITECTURE }
     $arch = switch ($cpu) { 'AMD64' { 'amd64' } 'ARM64' { 'arm64' } default { throw "touchgrass was not installed: there is no build for $cpu" } }
 
     $tmp = Join-Path ([IO.Path]::GetTempPath()) ('touchgrass-' + [Guid]::NewGuid().ToString('N'))
@@ -32,8 +34,11 @@
 
         Expand-Archive "$tmp\$file" -DestinationPath "$tmp\out" -Force
         New-Item -ItemType Directory -Force -Path $bin | Out-Null
-        try { Copy-Item "$tmp\out\touchgrass.exe" "$bin\touchgrass.exe" -Force }
-        catch { throw 'touchgrass was not installed: the old version is still running. Close it and run this again' }
+        # Copied beside the old one and then renamed, so that nobody can start half a program.
+        $new = "$bin\touchgrass-$PID.new"
+        Copy-Item "$tmp\out\touchgrass.exe" $new -Force
+        try { Move-Item $new "$bin\touchgrass.exe" -Force }
+        catch { Remove-Item $new -Force -ErrorAction SilentlyContinue; throw 'touchgrass was not installed: the old version is still running. Close it and run this again' }
     }
     finally { Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue }
 

@@ -46,8 +46,10 @@ get "$base/$file" "$tmp/$file" || stop "the download failed"
 
 tar -xzf "$tmp/$file" -C "$tmp" touchgrass || stop "the download could not be unpacked"
 mkdir -p "$bin"
-mv -f "$tmp/touchgrass" "$bin/touchgrass"
-chmod 755 "$bin/touchgrass"
+# Copied beside the old one and then renamed, so that nobody can start half a program.
+cp "$tmp/touchgrass" "$bin/.touchgrass-$$"
+chmod 755 "$bin/.touchgrass-$$"
+mv -f "$bin/.touchgrass-$$" "$bin/touchgrass"
 echo "Installed: $bin/touchgrass"
 case ":$PATH:" in
   *":$bin:"*) echo "Start it with: touchgrass" ;;

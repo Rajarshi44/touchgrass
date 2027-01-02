@@ -1,10 +1,13 @@
 {
   "name": "touchgrass",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local job search: scan company job boards, rank jobs against your CV, score the best, write tailored CVs and cover letters that never invent facts, track applications, and keep a healthy pace.",
   "author": { "name": "Rajarshi Mondal", "url": "https://github.com/Rajarshi44" },
   "homepage": "https://github.com/Rajarshi44/touchgrass",
   "repository": "https://github.com/Rajarshi44/touchgrass",
   "license": "MIT",
-  "keywords": ["jobs", "job-search", "internship", "resume", "cv", "career", "mcp"]
+  "keywords": ["jobs", "job-search", "internship", "resume", "cv", "career", "mcp"],
+  "mcpServers": {
+    "touchgrass": { "command": "${CLAUDE_PLUGIN_ROOT}/bin/touchgrass", "args": ["mcp"] }
+  }
 }
