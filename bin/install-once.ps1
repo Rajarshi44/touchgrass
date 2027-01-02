@@ -2,6 +2,9 @@
 # installs, the others wait for it.
 param([string]$exe, [string]$log)
 
+# Only Windows' own modules: looking through every module on the computer can take PowerShell minutes.
+$env:PSModulePath = "$PSHOME\Modules"
+
 if (-not $log) {
     # AI tools stop waiting after a while (Claude Code after 30 seconds) and stop what they started. A
     # program whose parent has already ended is not stopped with it, so the install goes on and the next

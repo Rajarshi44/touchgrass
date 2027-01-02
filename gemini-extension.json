@@ -1,6 +1,6 @@
 {
   "name": "touchgrass",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Local job search: scan, rank, score, tailor, track — and stay sane.",
   "contextFileName": "skills/touchgrass/SKILL.md",
   "mcpServers": {
