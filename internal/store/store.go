@@ -198,11 +198,18 @@ func Open(path string) (*DB, error) {
 	}
 	db.SetMaxOpenConns(1)
 	d := &DB{sql: db}
-	if err := d.migrate(); err != nil {
-		db.Close()
-		return nil, err
+	// SQLite does not wait for another program while a new file is being set up, whatever busy_timeout
+	// says. An AI tool can start touchgrass several times in the same moment.
+	for end := time.Now().Add(10 * time.Second); ; time.Sleep(50 * time.Millisecond) {
+		err := d.migrate()
+		if err == nil {
+			return d, nil
+		}
+		if time.Now().After(end) || !strings.Contains(err.Error(), "SQLITE_BUSY") {
+			db.Close()
+			return nil, err
+		}
 	}
-	return d, nil
 }
 
 func (d *DB) Close() error { return d.sql.Close() }
