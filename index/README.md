@@ -1,25 +1,25 @@
 # Where touchgrass looks
 
-**13769 company job boards.** This list updates itself: a workflow looks for new companies every day and adds those with open jobs. Last change: 1 January 2027.
+**13848 company job boards.** This list updates itself: a workflow looks for new companies every day and adds those with open jobs. Last change: 2 January 2027.
 
 | System | Boards |
 |---|---|
-| greenhouse | 4136 |
+| greenhouse | 4139 |
 | ashby | 1861 |
-| workday | 1611 |
+| workday | 1650 |
 | hrmos | 1053 |
 | recruitee | 943 |
-| smartrecruiters | 867 |
+| smartrecruiters | 872 |
 | softgarden | 684 |
 | herp | 373 |
 | lever | 309 |
+| oracle | 236 |
 | comeet | 228 |
 | jobvite | 228 |
-| jazzhr | 222 |
-| oracle | 220 |
-| rippling | 182 |
-| bamboohr | 165 |
-| ukg | 130 |
+| jazzhr | 223 |
+| rippling | 185 |
+| bamboohr | 172 |
+| ukg | 135 |
 | traffit | 104 |
 | talentio | 96 |
 | kula | 60 |
@@ -39,8 +39,8 @@
 | manatal | 1 |
 | workable | 1 |
 
-## Added last (716)
+## Added last (79)
 
-Abnormal Security, All Purpose, Altis, Beli, Bliro, Concept, Crossjoin Solutions, Dulo, Goodlord, Headout, Hook Music, Inbolt, Ironsite, Kandou AI, Kepora, Newtson Industries, NODA AI, Nowadays, Primordiant, Prosus, SideShift, Sine Engineering, SugarCRM, Thoughtworks, Lendable, Zeromatter, Ascend Analytics, Bits in Glass, MVP One, ClearDemand, ClearSpace, Colorfuel, GreenTomatoMedia, GVF Group, JB Harris Group, MaRS Discovery District, Medicus Economics, Noction, Optimum7, Overwatch Imaging, Plus3 IT Systems, Rally Assets, Richmond Marketing, RidgeTech Automation, Steigerwaldt Land Services, Tangram Flex, United Mailing Services, VitalHub, Zendrop, Zenlayer, Appointedd, AURIC, Bear Robotics, Bitdeer Technologies Group, CENSUS SA, eigenblue, Eureka Robotics, Forge Nano, Gastronomous Technologies Inc., Heirs Technologies and 648 more.
+Conxai, Digico Solutions, LemonEdge, LMP Group, Securonix, Trax Technologies, WingSwept, Aspen Ai, Covan Group, Pyramid Healthcare, Flexi Software, McDermott, MAS Holdings, KPMG, Travelport, Idaho National Laboratory, CentraCare, ArcelorMittal, Texas Children's Hospital, PETRONAS, Income Insurance, Business Integration Partners (BIP), Virtuos, Atruvia, Trail King, Digitide, Honeywell Aerospace, Ghost Robotics, Mod Op, PointWire, BDO, Business Changers, Deloitte, FEMSA, t.serv, Housing Works, Network Health, Park Place Technologies, 1st Source, Buckle, Auto Club Group, AES, AIA Group, AIG, Albemarle, Avera, Baird, First Financial Bank, Louisiana Blue, Bank of Montreal, Boston Dynamics, BP, CareSource, Systems, LLC, Crowdstrike, CandS Wholesale Grocers, Dollar Tree, Essex, First Financial, Flex and 18 more.
 
 This page and [boards-found.yml](boards-found.yml) are written by `touchgrass index discover`. To add a company yourself, put one line in [boards.yml](boards.yml).

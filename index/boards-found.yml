@@ -13722,3 +13722,82 @@ boards:
   - {name: "Worldpac", ats: workday, board: "worldpac.wd108.myworkdayjobs.com/worldpac_careers"}
   - {name: "King", ats: workday, board: "xboxgaming.wd1.myworkdayjobs.com/king_external_careers"}
   - {name: "ZOLL Medical", ats: workday, board: "zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp"}
+  - {name: "Conxai", ats: bamboohr, board: "conxai"}
+  - {name: "Digico Solutions", ats: bamboohr, board: "digicosolutions"}
+  - {name: "LemonEdge", ats: bamboohr, board: "lemonedge"}
+  - {name: "LMP Group", ats: bamboohr, board: "lmpgroup"}
+  - {name: "Securonix", ats: bamboohr, board: "securonix"}
+  - {name: "Trax Technologies", ats: bamboohr, board: "traxtech"}
+  - {name: "WingSwept", ats: bamboohr, board: "wingswept"}
+  - {name: "Aspen Ai", ats: greenhouse, board: "aspenai"}
+  - {name: "Covan Group", ats: greenhouse, board: "covangroup"}
+  - {name: "Pyramid Healthcare", ats: greenhouse, board: "pyramidhealthcare"}
+  - {name: "Flexi Software", ats: jazzhr, board: "flexisoftware"}
+  - {name: "McDermott", ats: oracle, board: "edsv.fa.us2.oraclecloud.com/CX_1"}
+  - {name: "MAS Holdings", ats: oracle, board: "egmh.fa.us6.oraclecloud.com/CX_1"}
+  - {name: "KPMG", ats: oracle, board: "ejgk.fa.em2.oraclecloud.com/CX_3"}
+  - {name: "Travelport", ats: oracle, board: "ejzg.fa.us6.oraclecloud.com/CX_1"}
+  - {name: "Idaho National Laboratory", ats: oracle, board: "elhe.fa.us8.oraclecloud.com/CX_1002"}
+  - {name: "CentraCare", ats: oracle, board: "elyb.fa.us2.oraclecloud.com/CX_1001"}
+  - {name: "ArcelorMittal", ats: oracle, board: "emfg.fa.em4.oraclecloud.com/CX_4001"}
+  - {name: "Texas Children's Hospital", ats: oracle, board: "eohh.fa.us2.oraclecloud.com/CX"}
+  - {name: "PETRONAS", ats: oracle, board: "epuc.fa.ap1.oraclecloud.com/CX_4"}
+  - {name: "Income Insurance", ats: oracle, board: "etvy.fa.ap2.oraclecloud.com/CX_2001"}
+  - {name: "Business Integration Partners (BIP)", ats: oracle, board: "fa-etjb-saasfaprod1.fa.ocs.oraclecloud.com/CX_1"}
+  - {name: "Virtuos", ats: oracle, board: "fa-exhj-saasfaprod1.fa.ocs.oraclecloud.com/CX_1"}
+  - {name: "Atruvia", ats: oracle, board: "fa-exxd-saasfaprod1.fa.ocs.oraclecloud.com/CX_3"}
+  - {name: "Trail King", ats: oracle, board: "hcre.fa.us2.oraclecloud.com/CX_1"}
+  - {name: "Digitide", ats: oracle, board: "iaceiz.fa.ocs.oraclecloud.com/CX_1"}
+  - {name: "Honeywell Aerospace", ats: oracle, board: "icfcjb.fa.ocs.oraclecloud.com/CX_4001"}
+  - {name: "Ghost Robotics", ats: rippling, board: "ghost-robotics"}
+  - {name: "Mod Op", ats: rippling, board: "mod-op"}
+  - {name: "PointWire", ats: rippling, board: "pointwire"}
+  - {name: "BDO", ats: smartrecruiters, board: "BDO4"}
+  - {name: "Business Changers", ats: smartrecruiters, board: "BusinessChangers1"}
+  - {name: "Deloitte", ats: smartrecruiters, board: "DeloitteNetherlands"}
+  - {name: "FEMSA", ats: smartrecruiters, board: "FEMSA"}
+  - {name: "t.serv", ats: smartrecruiters, board: "TservAG"}
+  - {name: "Housing Works", ats: ukg, board: "recruiting.ultipro.com/hou1012houw/1bf12d6d-83cc-400b-8c20-2210c9595a27"}
+  - {name: "Network Health", ats: ukg, board: "recruiting.ultipro.com/net1004/4854471e-f2ab-4bed-a3cd-3f7a1072bfef"}
+  - {name: "Park Place Technologies", ats: ukg, board: "recruiting.ultipro.com/par1035pptl/e104637a-c3c6-4682-96d2-d7cc2662dc13"}
+  - {name: "1st Source", ats: ukg, board: "recruiting.ultipro.com/sts1000sco/bdcbc22d-c568-4b9f-bc84-421f9522fd47"}
+  - {name: "Buckle", ats: ukg, board: "recruiting2.ultipro.com/buc1007bucc/7bae581a-2d4c-4084-95b1-d533dea8a3b1"}
+  - {name: "Auto Club Group", ats: workday, board: "acg.wd1.myworkdayjobs.com/Careers"}
+  - {name: "AES", ats: workday, board: "aes.wd1.myworkdayjobs.com/AES_US"}
+  - {name: "AIA Group", ats: workday, board: "aia.wd3.myworkdayjobs.com/external"}
+  - {name: "AIG", ats: workday, board: "aig.wd1.myworkdayjobs.com/aig"}
+  - {name: "Albemarle", ats: workday, board: "albemarle.wd5.myworkdayjobs.com/External"}
+  - {name: "Avera", ats: workday, board: "avera.wd5.myworkdayjobs.com/avera-careers"}
+  - {name: "Baird", ats: workday, board: "baird.wd1.myworkdayjobs.com/careers"}
+  - {name: "Baird", ats: workday, board: "baird.wd1.myworkdayjobs.com/hidden"}
+  - {name: "First Financial Bank", ats: workday, board: "bankatfirst.wd1.myworkdayjobs.com/ffb"}
+  - {name: "Louisiana Blue", ats: workday, board: "bcbsla.wd1.myworkdayjobs.com/Generation_Blue"}
+  - {name: "Bank of Montreal", ats: workday, board: "bmo.wd3.myworkdayjobs.com/Privileged"}
+  - {name: "Boston Dynamics", ats: workday, board: "bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"}
+  - {name: "BP", ats: workday, board: "bpinternational.wd3.myworkdayjobs.com/bpCareers"}
+  - {name: "CareSource", ats: workday, board: "caresource.wd1.myworkdayjobs.com/caresource"}
+  - {name: "Systems, LLC", ats: workday, board: "chamberlain.wd1.myworkdayjobs.com/Systems_LLC"}
+  - {name: "Crowdstrike", ats: workday, board: "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"}
+  - {name: "C&S Wholesale Grocers", ats: workday, board: "cswg.wd1.myworkdayjobs.com/cs_careers"}
+  - {name: "Dollar Tree", ats: workday, board: "dollartree.wd5.myworkdayjobs.com/dollartreeus"}
+  - {name: "Essex", ats: workday, board: "essex.wd5.myworkdayjobs.com/essexcareers"}
+  - {name: "First Financial", ats: workday, board: "ffin.wd1.myworkdayjobs.com/First_Financial_Bank"}
+  - {name: "Flex", ats: workday, board: "flextronics.wd1.myworkdayjobs.com/AXIOM_Careers"}
+  - {name: "FLSmidth", ats: workday, board: "flsmidth.wd3.myworkdayjobs.com/FLS_Global"}
+  - {name: "Greenheck Group", ats: workday, board: "greenheckgroup.myworkdayjobs.com/External"}
+  - {name: "Hilcorp", ats: workday, board: "hec.wd5.myworkdayjobs.com/hilcorp_energy_company"}
+  - {name: "Heidelberg Materials", ats: workday, board: "heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site"}
+  - {name: "Höganäs", ats: workday, board: "hoganas.wd3.myworkdayjobs.com/Careers"}
+  - {name: "Midwest Heritage", ats: workday, board: "hyvee.wd1.myworkdayjobs.com/midwestheritagecareers"}
+  - {name: "Inmar Intelligence", ats: workday, board: "inmar.wd1.myworkdayjobs.com/inmarcareers"}
+  - {name: "Invesco", ats: workday, board: "invesco.wd1.myworkdayjobs.com/IVZearlycareers"}
+  - {name: "MKS Instruments", ats: workday, board: "mksinst.wd1.myworkdayjobs.com/MKSCareersUniversity"}
+  - {name: "NCR", ats: workday, board: "ncr.wd1.myworkdayjobs.com/ext_apac"}
+  - {name: "Novacore", ats: workday, board: "nsminc.wd1.myworkdayjobs.com/Novacore_Careers"}
+  - {name: "Scotts Miracle-Gro", ats: workday, board: "scottsmiraclegro.wd5.myworkdayjobs.com/smgexternal"}
+  - {name: "Sony", ats: workday, board: "sonyglobal.wd1.myworkdayjobs.com/SonyJapanCareers"}
+  - {name: "Tencent", ats: workday, board: "tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform"}
+  - {name: "TransPerfect", ats: workday, board: "transperfect.wd5.myworkdayjobs.com/transperfect"}
+  - {name: "Vertex Education", ats: workday, board: "vertexeducation.wd1.myworkdayjobs.com/vertexcareers"}
+  - {name: "Helm Operations", ats: workday, board: "volarisgroup.wd3.myworkdayjobs.com/helmoperations"}
+  - {name: "MarketStar", ats: workday, board: "wasatchproperty.wd1.myworkdayjobs.com/MarketStarCareers"}
